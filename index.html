@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zumba с Александрой Мельниковой | Танцуй и худей с удовольствием</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Анимированный фон -->
+    <div class="animated-bg">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">ZUMBA</span>
+                <span class="logo-accent">FIT</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">О тренере</a></li>
+                <li><a href="#benefits" class="nav-link">Преимущества</a></li>
+                <li><a href="#schedule" class="nav-link">Расписание</a></li>
+                <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                <li><a href="#reviews" class="nav-link">Отзывы</a></li>
+                <li><a href="#pricing" class="nav-link">Цены</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+                <li class="nav-menu-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                        <i class="fas fa-moon"></i>
+                        <i class="fas fa-sun"></i>
+                    </button>
+                    <a href="#contact" class="btn btn-nav">Записаться</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero секция -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">🔥 Присоединяйся к движению</span>
+                <h1 class="hero-title">
+                    <span class="gradient-text">ZUMBA</span>
+                    <br>с Александрой
+                </h1>
+                <p class="hero-subtitle">Танцуй, худей и заряжайся энергией на ярких тренировках!</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="500">0</span>
+                        <span class="stat-label">довольных клиентов</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="8">0</span>
+                        <span class="stat-label">лет опыта</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="20">0</span>
+                        <span class="stat-label">групп в неделю</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary btn-lg">
+                        <i class="fas fa-fire"></i> Записаться на пробное
+                    </a>
+                    <a href="#about" class="btn btn-outline btn-lg">
+                        <i class="fas fa-play"></i> Узнать больше
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <div class="image-glow"></div>
+                    <img src="foto/Glav/zuma.jpg" alt="Александра Мельникова — Zumba тренер" class="hero-photo">
+                </div>
+                <div class="floating-card card-1">
+                    <i class="fas fa-heart"></i>
+                    <span>Энергия</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-music"></i>
+                    <span>Ритм</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-fire"></i>
+                    <span>Результат</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Листай вниз</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- О тренере -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-image">
+                <div class="image-frame">
+                    <div class="frame-decoration"></div>
+                    <img src="foto/photo_2025-09-07_15-17-36.jpg" alt="Александра Мельникова" class="about-photo-img">
+                </div>
+                <div class="experience-badge">
+                    <span class="exp-number">8+</span>
+                    <span class="exp-text">лет опыта</span>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-badge">Знакомство</span>
+                <h2 class="section-title">Мельникова <span class="gradient-text">Александра</span></h2>
+                <h3 class="section-subtitle">Сертифицированный Zumba-тренер</h3>
+                <p class="about-text">
+                    Привет! Я создала пространство, где каждая тренировка — это праздник движения и музыки. 
+                    Моя миссия — показать, что фитнес может быть в радость, а результат приходит через удовольствие!
+                </p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="fas fa-certificate"></i>
+                        <div>
+                            <strong>Сертификат Zumba® Basic</strong>
+                            <span>Международная лицензия</span>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-medal"></i>
+                        <div>
+                            <strong>Сертификат Zumba® Step</strong>
+                            <span>Продвинутый уровень</span>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <strong>Образование</strong>
+                            <span>Спортивная академия, фитнес-направление</span>
+                        </div>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-calendar-check"></i> Записаться на тренировку
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Почему Zumba</span>
+                <h2 class="section-title">Танцуй и <span class="gradient-text">преображайся</span></h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Сжигание калорий</h3>
+                    <p>До 800 ккал за одну тренировку! Интенсивные движения в ритме музыки.</p>
+                    <div class="benefit-progress">
+                        <div class="progress-bar" style="--progress: 90"></div>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Антистресс</h3>
+                    <p>Танцы высвобождают эндорфины. Забудь о проблемах — только ты и музыка!</p>
+                    <div class="benefit-progress">
+                        <div class="progress-bar" style="--progress: 95"></div>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Комьюнити</h3>
+                    <p>Найди новых друзей в нашей дружной команде единомышленников.</p>
+                    <div class="benefit-progress">
+                        <div class="progress-bar" style="--progress: 100"></div>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Тонус мышц</h3>
+                    <p>Подтянутое тело без изнурительных тренировок в зале.</p>
+                    <div class="benefit-progress">
+                        <div class="progress-bar" style="--progress: 85"></div>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Чувство ритма</h3>
+                    <p>Развивай координацию и музыкальность через латинские ритмы.</p>
+                    <div class="benefit-progress">
+                        <div class="progress-bar" style="--progress: 80"></div>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Уверенность</h3>
+                    <p>Полюби своё тело и почувствуй себя звездой танцпола!</p>
+                    <div class="benefit-progress">
+                        <div class="progress-bar" style="--progress: 100"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Расписание -->
+    <section class="schedule" id="schedule">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">План занятий</span>
+                <h2 class="section-title">Расписание <span class="gradient-text">тренировок</span></h2>
+            </div>
+            <div class="schedule-tabs">
+                <button class="tab-btn active" data-tab="monday">Понедельник</button>
+                <button class="tab-btn" data-tab="wednesday">Среда</button>
+                <button class="tab-btn" data-tab="friday">Пятница</button>
+                <button class="tab-btn" data-tab="saturday">Суббота</button>
+            </div>
+            <div class="schedule-content">
+                <div class="schedule-day active" id="monday">
+                    <div class="class-card">
+                        <div class="class-time">
+                            <i class="far fa-clock"></i>
+                            <span>18:00 - 19:00</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Zumba Basic</h4>
+                            <p>Группа для начинающих</p>
+                        </div>
+                        <div class="class-level level-beginner">Начинающие</div>
+                    </div>
+                    <div class="class-card">
+                        <div class="class-time">
+                            <i class="far fa-clock"></i>
+                            <span>19:30 - 20:30</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Zumba Toning</h4>
+                            <p>Силовая тренировка с гантелями</p>
+                        </div>
+                        <div class="class-level level-advanced">Продвинутые</div>
+                    </div>
+                </div>
+                <div class="schedule-day" id="wednesday">
+                    <div class="class-card">
+                        <div class="class-time">
+                            <i class="far fa-clock"></i>
+                            <span>18:00 - 19:00</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Zumba Gold</h4>
+                            <p>Щадящая программа</p>
+                        </div>
+                        <div class="class-level level-beginner">Все уровни</div>
+                    </div>
+                    <div class="class-card">
+                        <div class="class-time">
+                            <i class="far fa-clock"></i>
+                            <span>20:00 - 21:00</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Zumba Hot</h4>
+                            <p>Интенсивная кардио-тренировка</p>
+                        </div>
+                        <div class="class-level level-advanced">Продвинутые</div>
+                    </div>
+                </div>
+                <div class="schedule-day" id="friday">
+                    <div class="class-card">
+                        <div class="class-time">
+                            <i class="far fa-clock"></i>
+                            <span>17:00 - 18:00</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Zumba Kids</h4>
+                            <p>Детская группа 7-12 лет</p>
+                        </div>
+                        <div class="class-level level-beginner">Дети</div>
+                    </div>
+                    <div class="class-card">
+                        <div class="class-time">
+                            <i class="far fa-clock"></i>
+                            <span>19:00 - 20:30</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Zumba Party</h4>
+                            <p>Открытая тренировка-вечеринка</p>
+                        </div>
+                        <div class="class-level level-all">Все уровни</div>
+                    </div>
+                </div>
+                <div class="schedule-day" id="saturday">
+                    <div class="class-card">
+                        <div class="class-time">
+                            <i class="far fa-clock"></i>
+                            <span>11:00 - 12:00</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Zumba Morning</h4>
+                            <p>Заряд бодрости на весь день</p>
+                        </div>
+                        <div class="class-level level-all">Все уровни</div>
+                    </div>
+                    <div class="class-card">
+                        <div class="class-time">
+                            <i class="far fa-clock"></i>
+                            <span>12:30 - 13:30</span>
+                        </div>
+                        <div class="class-info">
+                            <h4>Zumba Step</h4>
+                            <p>Тренировка с платформой</p>
+                        </div>
+                        <div class="class-level level-advanced">Продвинутые</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Истории успеха</span>
+                <h2 class="section-title">Отзывы <span class="gradient-text">клиентов</span></h2>
+            </div>
+            <div class="reviews-slider">
+                <div class="review-card active">
+                    <div class="review-content">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">
+                            «Александра — лучший тренер! Хожу на Zumba уже полгода, минус 12 кг и куча энергии! 
+                            Каждая тренировка как праздник. Рекомендую всем!»
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="author-info">
+                                <strong>Елена К.</strong>
+                                <span>Занимается 6 месяцев</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-result">
+                        <span class="result-number">-12 кг</span>
+                        <span class="result-label">за 6 месяцев</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-content">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">
+                            «Никогда не думала, что смогу танцевать! Александра умеет объяснить так, 
+                            что всё получается. Теперь это моя любимая часть недели!»
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="author-info">
+                                <strong>Мария С.</strong>
+                                <span>Занимается 3 месяца</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-result">
+                        <span class="result-number">-5 кг</span>
+                        <span class="result-label">за 3 месяца</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-content">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">
+                            «Привела дочку на детскую группу — теперь хожу сама! 
+                            Отличная атмосфера, профессиональный подход и реальные результаты.»
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="author-info">
+                                <strong>Ольга П.</strong>
+                                <span>Занимается 1 год</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-result">
+                        <span class="result-number">-15 кг</span>
+                        <span class="result-label">за 1 год</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reviews-nav">
+                <button class="review-nav-btn prev" aria-label="Предыдущий">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="reviews-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="review-nav-btn next" aria-label="Следующий">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Атмосфера</span>
+                <h2 class="section-title">Фото с <span class="gradient-text">тренировок</span></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="foto/photo_2025-10-16_21-40-28.jpg" alt="Тренировка Zumba">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-heart"></i>
+                        <span>Энергия</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="foto/photo_2025-10-16_21-40-29.jpg" alt="Тренировка Zumba">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-music"></i>
+                        <span>Ритм</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="foto/photo_2025-10-16_21-40-30.jpg" alt="Тренировка Zumba">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-fire"></i>
+                        <span>Драйв</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="foto/photo_2025-10-16_21-40-31.jpg" alt="Тренировка Zumba">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-users"></i>
+                        <span>Команда</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="foto/photo_2025-10-16_21-40-32.jpg" alt="Тренировка Zumba">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-star"></i>
+                        <span>Результат</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="foto/photo_2025-09-07_15-17-36.jpg" alt="Тренировка Zumba">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-smile"></i>
+                        <span>Эмоции</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цены -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Инвестиция в себя</span>
+                <h2 class="section-title">Варианты <span class="gradient-text">посещения</span></h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Пробное</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">500</span>
+                            <span class="price-currency">₽</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 1 тренировка</li>
+                        <li><i class="fas fa-check"></i> Знакомство с тренером</li>
+                        <li><i class="fas fa-check"></i> Оценка уровня подготовки</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Абонемент</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Скидки</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Попробовать</a>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Популярный</div>
+                    <div class="pricing-header">
+                        <h3>Старт</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">3 500</span>
+                            <span class="price-currency">₽</span>
+                        </div>
+                        <span class="price-period">/ месяц</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 8 тренировок</li>
+                        <li><i class="fas fa-check"></i> 2 занятия в неделю</li>
+                        <li><i class="fas fa-check"></i> Поддержка в чате</li>
+                        <li><i class="fas fa-check"></i> Заморозка 3 дня</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Гостевой визит</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Выбрать</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Безлимит</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">5 900</span>
+                            <span class="price-currency">₽</span>
+                        </div>
+                        <span class="price-period">/ месяц</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Безлимитные занятия</li>
+                        <li><i class="fas fa-check"></i> Любые группы</li>
+                        <li><i class="fas fa-check"></i> Приоритетная запись</li>
+                        <li><i class="fas fa-check"></i> Заморозка 7 дней</li>
+                        <li><i class="fas fa-check"></i> +1 гостевой визит</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Выбрать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Связаться</span>
+                <h2 class="section-title">Запишись на <span class="gradient-text">тренировку</span></h2>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Телефон</h4>
+                            <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/79991234567">Написать в WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram"></i>
+                        </div>
+                        <div>
+                            <h4>Telegram</h4>
+                            <a href="https://t.me/zumba_alexandra">@zumba_alexandra</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>г. Москва, ул. Спортивная, 15</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder=" " required>
+                        <label for="name">Ваше имя</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder=" " required>
+                        <label for="phone">Телефон</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="program" name="program" required>
+                            <option value="" disabled selected></option>
+                            <option value="basic">Zumba Basic</option>
+                            <option value="toning">Zumba Toning</option>
+                            <option value="gold">Zumba Gold</option>
+                            <option value="kids">Zumba Kids</option>
+                        </select>
+                        <label for="program">Программа</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fas fa-paper-plane"></i> Отправить заявку
+                    </button>
+                    <p class="form-note">
+                        <i class="fas fa-shield-alt"></i>
+                        Ваши данные под защитой
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-text">ZUMBA</span>
+                        <span class="logo-accent">FIT</span>
+                    </a>
+                    <p>Танцуй, худей и будь счастлив!</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">О тренере</a>
+                    <a href="#schedule">Расписание</a>
+                    <a href="#pricing">Цены</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Мельникова Александра. Все права защищены.</p>
+                <p>Zumba® is a licensed trademark of Zumba Fitness, LLC.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка наверх -->
+    <button class="scroll-top" id="scrollTop" aria-label="Наверх">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Переключатель темы (плавающий) -->
+    <button class="theme-toggle-floating" id="themeToggleFloating" aria-label="Переключить тему">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Модальное окно -->
+    <div class="modal" id="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body">
+                <i class="fas fa-check-circle"></i>
+                <h3>Заявка отправлена!</h3>
+                <p>Я свяжусь с вами в ближайшее время для подтверждения записи.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
